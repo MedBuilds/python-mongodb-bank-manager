@@ -4,7 +4,7 @@ from operations.create import create
 from operations.update import update
 from operations.delete import delete
 from operations.deposit import deposit
-# from operations.withdrawal import withdrawal
+from operations.withdrawal import withdrawal
 
 while True:
     print('\n------------ MENU ------------')
@@ -27,7 +27,7 @@ while True:
         case "4" : update()
         case "5" : delete()
         case "6" : deposit()
-        # case "7" : withdrawal()
+        case "7" : withdrawal()
         case "0" :
             print('Goodbye! Have a great day!')
             break
