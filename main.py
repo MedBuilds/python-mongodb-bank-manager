@@ -1,4 +1,4 @@
-# from operations.read import read
+from operations.read import read
 # from operations.search import search
 from operations.create import create
 # from operations.update import update
@@ -21,7 +21,7 @@ while True:
     choice = input("What's ur choice? : ")
 
     match choice :
-        # case "1" : read()
+        case "1" : read()
         # case "2" : search()
         case "3" : create()
         # case "4" : update()
