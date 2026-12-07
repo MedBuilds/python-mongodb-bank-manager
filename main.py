@@ -3,7 +3,7 @@ from operations.search import search
 from operations.create import create
 from operations.update import update
 from operations.delete import delete
-# rom operations.deposit import deposit
+from operations.deposit import deposit
 # from operations.withdrawal import withdrawal
 
 while True:
@@ -26,7 +26,7 @@ while True:
         case "3" : create()
         case "4" : update()
         case "5" : delete()
-        # case "6" : deposit()
+        case "6" : deposit()
         # case "7" : withdrawal()
         case "0" :
             print('Goodbye! Have a great day!')
