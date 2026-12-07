@@ -1,5 +1,5 @@
 from operations.read import read
-# from operations.search import search
+from operations.search import search
 from operations.create import create
 # from operations.update import update
 # from operations.delete import delete
@@ -22,7 +22,7 @@ while True:
 
     match choice :
         case "1" : read()
-        # case "2" : search()
+        case "2" : search()
         case "3" : create()
         # case "4" : update()
         # case "5" : delete()
