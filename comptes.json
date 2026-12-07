@@ -1,0 +1,70 @@
+[{
+  "_id": 1,
+  "NumeroCpt": 100,
+  "TypeCpt": "epargne",
+  "solde": 4000,
+  "client": {
+    "CIN": "j12345",
+    "nom": "el",
+    "prenom": "khadija"
+  },
+  "Depots": [
+    {
+      "numop": 1002,
+      "dateop": "16-11-2026",
+      "montant": 8000
+    },
+    {
+      "numop": 1001,
+      "dateop": "16-11-2026",
+      "montant": 15000
+    }
+  ],
+  "Retrait": [
+    {
+      "numop": 1001,
+      "dateop": "1-11-2027",
+      "montant": 1000
+    },
+    {
+      "numop": 1002,
+      "dateop": "25-04-2027",
+      "montant": 3500
+    }
+  ]
+},
+{
+  "_id": 2,
+  "NumeroCpt": 200,
+  "TypeCpt": "courant",
+  "solde": 8000,
+  "client": {
+    "CIN": "j098765",
+    "nom": "el",
+    "prenom": "soad"
+  },
+  "Depots": [
+    {
+      "numop": 1002,
+      "dateop": "16-11-2026",
+      "montant": 8000
+    },
+    {
+      "numop": 1001,
+      "dateop": "16-11-2026",
+      "montant": 15000
+    }
+  ],
+  "Retrait": [
+    {
+      "numop": 1001,
+      "dateop": "1-11-2027",
+      "montant": 7000
+    },
+    {
+      "numop": 10020,
+      "dateop": "25-04-2027",
+      "montant": 4500
+    }
+  ]
+}]
